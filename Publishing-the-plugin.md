@@ -13,6 +13,8 @@ Make sure the repository field is set in your `package.json`:
 If you're publishing for the first time and __after__ the PR to the upstream Sketch plugin repo is merged, use:
 
 ```shell
+# Replace with your Github access token (with permissions: `repo`)
+$ npx skpm login <token>
 $ npx skpm publish
 ```
 
@@ -20,4 +22,10 @@ $ npx skpm publish
 
 ## Publishing a new version
 
-An npm run-task is provided to automate releasing a new version of the plugin.
+An npm run-task is provided to automate releasing a new version of the plugin. You should update according to the appropriate semver level:
+
+```shell
+$ npm run publish:minor
+```
+
+This will automatically create a new tag, and an update will be available in Sketch or via Sketch Runner.
