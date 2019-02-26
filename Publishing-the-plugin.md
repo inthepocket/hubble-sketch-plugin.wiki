@@ -22,6 +22,8 @@ $ npx skpm publish
 
 ## Publishing a new version
 
+> 👉 __Make sure you are always releasing on the master branch and use skpm or the provided run-tasks.__
+
 An npm run-task is provided to automate releasing a new version of the plugin. You should update according to the appropriate semver level:
 
 ```shell
