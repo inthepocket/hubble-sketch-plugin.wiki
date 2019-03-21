@@ -27,7 +27,7 @@ $ npx skpm publish
 An npm run-task is provided to automate releasing a new version of the plugin. You should update according to the appropriate semver level:
 
 ```shell
-$ npm run publish:minor
+$ npm run release:minor
 ```
 
 This will automatically create a new tag, and an update will be available in Sketch or via Sketch Runner.
