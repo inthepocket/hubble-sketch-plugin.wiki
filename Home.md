@@ -1,4 +1,4 @@
-Welcome to the hubble-sketch-plugin wiki!
+![Logo](https://github.com/inthepocket/hubble-sketch-plugin/blob/master/.github/hubble-sketch-plugin-banner.png)
 
 ## Getting started
 
