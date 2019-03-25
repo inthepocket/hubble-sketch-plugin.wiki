@@ -9,5 +9,6 @@ __Using the plugin with Hubble__
 
 __Development__
 - [Debugging the plugin](https://github.com/inthepocket/hubble-sketch-plugin/wiki/Debugging-the-plugin)
+- [Running in watch mode](https://github.com/inthepocket/hubble-sketch-plugin/wiki/Running-in-watch-mode)
 - [Publishing the plugin](/inthepocket/hubble-sketch-plugin/wiki/Publishing-the-plugin)
 - [Using skpm with Babel & Webpack](https://github.com/inthepocket/hubble-sketch-plugin/wiki/Using-skpm-with-Babel-&-Webpack)
