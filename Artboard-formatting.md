@@ -6,7 +6,7 @@ All your design tokens should be placed on a page inside the document called `pr
 
 ## Artboard formatting
 
-Tokens can be extracted by following the artboard format. Name your Artboards occording to the format to have them extracted if they support Artboard formatting:
+Tokens can be extracted by following the artboard format. Name your Artboards according to the format to have them extracted if they support Artboard formatting:
 
 ```plaintext
 primitives/<token>/<id>/variant
