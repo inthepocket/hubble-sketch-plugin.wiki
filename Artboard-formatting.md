@@ -24,5 +24,5 @@ Some tokens have the option to be exported via Document tokens (e.g Sketch Docum
 | Plain colors | `color` | ✓ | ✓ | ✓ |
 | Gradients | `gradient` |   | ✓ | ✓ |
 | Text Styles | `text-style` |   |   | ✓ |
-| Inner & Drop Shadows | `shadow` |   | ✓ |   |
+| Inner & Drop Shadows | `inner-shadow`, `drop-shadow` |   | ✓ |   |
 | Border Style (+color) | `border` |   | ✓ |   |
