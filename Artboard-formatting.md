@@ -26,3 +26,5 @@ Some tokens have the option to be exported via Document tokens (e.g Sketch Docum
 | Text Styles | `text-style` |   |   | ✓ |
 | Inner & Drop Shadows | `inner-shadow`, `drop-shadow` |   | ✓ |   |
 | Border Style (+color) | `border` |   | ✓ |   |
+
+> ⚠️ Because Sketch does not tell us if a shadow is an inner or an outer shadow, you have to define it manually using the token format above.
